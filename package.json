@@ -3,13 +3,21 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:235": "playwright test tests/02_first_tests/235_TEST_I_PW.spec.ts --headed",
+    "test:236": "playwright test tests/02_first_tests/236_BCP_TEST_PW.spec.ts --headed",
+    "test:237": "playwright test tests/02_first_tests/237_BCP_Test_Options.spec.ts --headed"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.62.1",
-    "@types/node": "^26.2.0"
+    "@types/node": "^26.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
   }
 }

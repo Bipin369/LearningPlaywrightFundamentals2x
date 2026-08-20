@@ -4,9 +4,9 @@ This repository contains a Playwright test project for learning browser automati
 
 ## Project Overview
 
-- Playwright test configuration for Chromium, Firefox, and WebKit
-- Example browser tests demonstrating navigation and assertions
-- Ready for local execution and extension with more test scenarios
+- Playwright test configuration for Chromium
+- Basic tests covering annotations, fixtures, contexts, pages, and test options
+- Numbered examples in `tests/` for following the course progression
 
 ## Prerequisites
 
@@ -22,13 +22,27 @@ npm install
 ## Run the tests
 
 ```bash
-npx playwright test
+npm test
 ```
 
 Run in headed mode:
 
 ```bash
-npx playwright test --headed
+npm run test:headed
+```
+
+Run an individual lesson file:
+
+```bash
+npm run test:235
+npm run test:236
+npm run test:237
+```
+
+On Windows, use forward slashes when passing a test path directly to Playwright:
+
+```powershell
+npx playwright test "tests/02_first_tests/236_BCP_TEST_PW.spec.ts" --headed
 ```
 
 ## Useful Commands
@@ -36,6 +50,7 @@ npx playwright test --headed
 ```bash
 npx playwright test --ui
 npx playwright show-report
+npx playwright test --list
 ```
 
 ## Project Structure
@@ -48,7 +63,8 @@ npx playwright show-report
 ├── package-lock.json
 ├── playwright.config.ts
 ├── tests/
-│   └── example.spec.ts
+│   ├── 01_Basics/
+│   └── 02_first_tests/
 └── node_modules/   # ignored by git
 ```
 
