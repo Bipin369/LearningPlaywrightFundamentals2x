@@ -38,6 +38,7 @@ Run an individual lesson file:
 npm run test:235
 npm run test:236
 npm run test:237
+npm run test:238
 npm run test:context
 ```
 
@@ -46,7 +47,7 @@ Run Playwright specs with the Playwright test runner. The workspace is configure
 The numbered lesson folders cover:
 
 1. Basics and first tests
-2. Locators and commands
+2. Locators and commands, including the first TTA cart navigation test
 3. Session storage and reporting
 4. Multiple elements and web tables
 5. Selects, frames, and iframes
@@ -62,6 +63,7 @@ On Windows, use forward slashes when passing a test path directly to Playwright:
 
 ```powershell
 npx playwright test "tests/02_first_tests/236_BCP_TEST_PW.spec.ts" --headed
+npx playwright test "tests/03_Locators_Commands/238_LS.spec.ts" --headed
 npx playwright test "tests/Task_6July2026/2_Context.spec.ts" --headed
 ```
 
