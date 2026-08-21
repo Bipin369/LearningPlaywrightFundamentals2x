@@ -8,7 +8,8 @@
     "test:headed": "playwright test --headed",
     "test:235": "playwright test tests/02_first_tests/235_TEST_I_PW.spec.ts --headed",
     "test:236": "playwright test tests/02_first_tests/236_BCP_TEST_PW.spec.ts --headed",
-    "test:237": "playwright test tests/02_first_tests/237_BCP_Test_Options.spec.ts --headed"
+    "test:237": "playwright test tests/02_first_tests/237_BCP_Test_Options.spec.ts --headed",
+    "test:context": "playwright test tests/Task_6July2026/2_Context.spec.ts"
   },
   "keywords": [],
   "author": "",

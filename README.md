@@ -38,7 +38,10 @@ Run an individual lesson file:
 npm run test:235
 npm run test:236
 npm run test:237
+npm run test:context
 ```
+
+Run Playwright specs with the Playwright test runner. The workspace is configured so the generic Code Runner **Run Code** button detects `*.spec.ts` files and delegates them to Playwright. Ordinary TypeScript files continue to run with `ts-node`.
 
 The numbered lesson folders cover:
 
@@ -59,6 +62,17 @@ On Windows, use forward slashes when passing a test path directly to Playwright:
 
 ```powershell
 npx playwright test "tests/02_first_tests/236_BCP_TEST_PW.spec.ts" --headed
+npx playwright test "tests/Task_6July2026/2_Context.spec.ts" --headed
+```
+
+Do not use backslashes in the path argument because Playwright treats the argument as a regular expression and backslashes can prevent the file from matching.
+
+## Browser Context Example
+
+The `tests/Task_6July2026/2_Context.spec.ts` test opens the cart and bank applications in separate browser contexts. Each context has its own page and isolated session state:
+
+```powershell
+npm run test:context -- --headed
 ```
 
 ## Useful Commands

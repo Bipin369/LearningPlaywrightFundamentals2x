@@ -1,0 +1,6 @@
+{
+  "code-runner.runInTerminal": true,
+  "code-runner.executorMap": {
+    "typescript": "powershell -NoProfile -ExecutionPolicy Bypass -File \"${workspaceRoot}\\scripts\\run-code.ps1\" \"$fullFileName\""
+  }
+}
