@@ -6,7 +6,8 @@ This repository contains a Playwright test project for learning browser automati
 
 - Playwright test configuration for Chromium
 - Basic tests covering annotations, fixtures, contexts, pages, and test options
-- Numbered examples in `tests/` for following the course progression
+- Numbered examples in `tests/` for following the course progression, from locators through framework design
+- Practice projects and reusable templates for experimenting with Playwright patterns
 
 ## Prerequisites
 
@@ -39,6 +40,21 @@ npm run test:236
 npm run test:237
 ```
 
+The numbered lesson folders cover:
+
+1. Basics and first tests
+2. Locators and commands
+3. Session storage and reporting
+4. Multiple elements and web tables
+5. Selects, frames, and iframes
+6. Keyboard, hover, drag and drop, alerts, SVG, and Shadow DOM
+7. File upload, file download, scrolling, and assertions
+8. Test hooks and data-driven testing
+9. Page Object Model, fixtures, and miscellaneous concepts
+10. Advanced framework topics
+
+The `tests/Projects/` folder contains larger practice exercises. `tests/Template.spec.ts` is a starting point for new specs.
+
 On Windows, use forward slashes when passing a test path directly to Playwright:
 
 ```powershell
@@ -64,7 +80,15 @@ npx playwright test --list
 ├── playwright.config.ts
 ├── tests/
 │   ├── 01_Basics/
-│   └── 02_first_tests/
+│   ├── 02_first_tests/
+│   ├── 03_Locators_Commands/
+│   ├── 04_Session_Storage/
+│   ├── 05_Allure_Reporting/
+│   ├── ...
+│   ├── 23_Advance_Framework/
+│   ├── Projects/
+│   ├── Template.spec.ts
+│   └── example.spec.ts
 └── node_modules/   # ignored by git
 ```
 
